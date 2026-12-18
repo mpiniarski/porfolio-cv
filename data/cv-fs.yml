@@ -1,8 +1,8 @@
 based_on: "./cv-base.yml"
 cv:
   headline: "Senior Full-stack Engineer"
-  resume_page1_experience_rows: 3   # OSS entry is short; pull Dynamic Solutions' first slice onto page 1
-  summary: "Senior Full-stack Engineer with 10+ years of experience building complex systems, including data-heavy applications, visual CMS editors with drag-and-drop page editing, and scalable platform architectures using AWS and TypeScript. Led frontend development across enterprise platforms and internal tools, delivering AI-powered interfaces and analytical dashboards. Strong focus on performance, maintainability, and engineering quality (CI/CD, testing, a11y)."
+  resume_page1_experience_rows: 4
+  summary: "Senior Full-stack Engineer with 10+ years of experience building analytical dashboards, visual CMS editors, and AI-powered features with TypeScript, React, and AWS. Led frontend development for enterprise platforms and internal tools."
   short_summary: "Senior Full-stack Engineer building complex systems with TypeScript, React, and AWS — from AI-powered interfaces and visual CMS editors to data-heavy analytical dashboards."
   footer_tagline: "Senior Full-stack Engineer | React · Node.js · Kotlin"
   skills:
@@ -18,7 +18,23 @@ cv:
       details: "System design · Distributed systems · Performance optimization · Testing"
 
   experience_overrides:
-    # Page 1 carries Siemens only; Mann+Hummel continues on page 2 (scalar override — projects stay from cv-base).
+    - company: "Freelance Work"
+      highlights:
+        - "Contributed 6 merged PRs to Builder.io’s Agent-Native project and built Tasks, an official template that shares state and actions between AI agents and the UI."
+        - "Designed and refined prompts and evaluated AI models and their outputs for freelance validation projects."
+
     - company: "Dynamic Solutions"
       resume_break_projects_after: 1
+      project_highlights_overrides:
+        "SIEMENS (GroundFog)":
+          - "Led frontend development in a 10-person team on the Vue and GraphQL content platform powering siemens.com."
+          - "Delivered AI-powered search, chatbot interfaces, and live translation for the global platform."
+          - "Built a shared design system with ~30 documented components and integrated Playwright visual regression tests into CI."
+
+    - company: "No Spoon Tech Lab"
+      highlights:
+        - "Built real-time gaming chat with React, KotlinJS, and XMPP, and implemented custom server-side rendering in Node.js."
+
+    - company: "Appchance"
+      highlights: []
 

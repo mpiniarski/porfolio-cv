@@ -46,7 +46,24 @@ function applyExperienceOverrides(data: CvData): CvData {
     ...data.cv,
     experience: experience.map((entry) => {
       const override = overrides.find((o) => o.company === entry.company);
-      return override ? (deepMerge(entry, override) as CvExperienceItem) : entry;
+      if (!override) return entry;
+      const { project_highlights_overrides: projectHighlights, ...fields } = override;
+      const merged = deepMerge(entry, fields) as CvExperienceItem;
+      if (!projectHighlights) return merged;
+      const projects = merged.projects ?? [];
+      for (const name of Object.keys(projectHighlights)) {
+        if (!projects.some((project) => project.name === name)) {
+          throw new Error(`experience_overrides: no project "${name}" at "${entry.company}"`);
+        }
+      }
+      return {
+        ...merged,
+        projects: projects.map((project) =>
+          Object.hasOwn(projectHighlights, project.name)
+            ? { ...project, highlights: projectHighlights[project.name] }
+            : project,
+        ),
+      };
     }),
   };
   delete cv.experience_overrides;

@@ -39,7 +39,10 @@ export interface CvExperienceItem {
  * Variant-file override for one experience entry, matched by exact `company`.
  * Provided fields replace the base entry's; arrays (e.g. `highlights`) are replaced wholesale.
  */
-export type CvExperienceOverride = Partial<CvExperienceItem> & { company: string };
+export type CvExperienceOverride = Partial<CvExperienceItem> & {
+  company: string;
+  project_highlights_overrides?: Record<string, string[]>;
+};
 
 export interface CvEducationItem {
   institution: string;
