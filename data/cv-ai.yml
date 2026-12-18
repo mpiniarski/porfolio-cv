@@ -1,0 +1,96 @@
+based_on: "./cv-base.yml"
+
+cv:
+  headline: "AI Domain Expert | Software Engineering"
+  resume_page1_experience_rows: 3
+  summary: "Software engineering domain expert with 10 years of experience building and reviewing complex systems across enterprise technology, financial analytics, content platforms, and developer tooling. Hands-on experience in freelance AI validation projects, including prompt engineering, prompt authoring and refinement, AI model evaluation, and critical assessment of AI-generated outputs. Combines strong analytical judgment and attention to detail with clear technical communication, constructive feedback, and experience collaborating independently in distributed teams."
+  short_summary: "Software engineering domain expert with hands-on experience in prompt engineering, AI model evaluation, and AI output review, backed by 10 years of building complex software systems."
+
+  footer_tagline: "AI Domain Expert | Software Engineering · AI Evaluation · Prompt Engineering"
+
+  skills:
+    - label: "AI Training & Evaluation"
+      details: "Prompt engineering and refinement · AI model and output evaluation · Data annotation"
+
+    - label: "Frontend"
+      details: "TypeScript · React · Vue · Next.js · REST · GraphQL · Vite · Design systems · a11y"
+
+    - label: "Backend & Platform"
+      details: "TypeScript · Node.js · Kotlin · Java · REST API design · Authentication systems · Microservices"
+
+    - label: "Cloud & Data"
+      details: "AWS · Terraform · Docker · MongoDB · Data modeling · CI/CD · Observability (New Relic, Sentry)"
+
+    - label: "Architecture & Review"
+      details: "System design · Distributed systems · Performance · Testing · Technical review and writing"
+
+  experience_overrides:
+    - company: "Freelance Work"
+      position: "AI Evaluator & Open Source Contributor"
+      highlights:
+        - "Delivered freelance AI validation projects involving prompt engineering, prompt authoring and refinement, AI model evaluation, and critical evaluation of AI-generated outputs for accuracy, logic, and quality."
+        - "Contributed to Builder.io's Agent-Native project across a full-stack TypeScript/Node.js/React codebase, including a core error-routing fix, improvements to template applications, and developer tooling."
+        - "Designed and built Tasks, a personal task manager accepted as an official template application, applying agent-native patterns in which AI agents and the UI share the same state and actions."
+        - "Reported security issues, reviewed framework behavior, and shared clear product feedback directly with the Builder.io team."
+
+    - company: "Balyasny Asset Management (BAM)"
+      highlights:
+        - "Worked directly with risk managers to analyze complex financial requirements and translate them into accurate decision-support tools used by ~1000 users."
+        - "Built React dashboards and configurable visualizations for exploring large-scale financial datasets, requiring careful validation of data behavior and analytical workflows."
+        - "Developed an advanced Highcharts editor supporting candlestick, scatter, and bar visualizations with configurable axes, data series, styling, and data selection."
+        - "Improved the responsiveness and reliability of high-volume data views through profiling, virtualization, efficient caching, and systematic technical evaluation."
+
+    - company: "Dynamic Solutions"
+      resume_break_projects_after: 1
+
+# -----------------------------------------------------------------------------
+# TARGET JOB DESCRIPTION
+# Source: https://jobs.micro1.ai/post/9376db02-e91b-41e3-b10c-e865ff8aa2a6
+#
+# Role Title: AI Domain Expert
+# Role Type: Contractor (Part Time)
+# Location: Remote
+#
+# micro1 is engaging AI Domain Experts to contribute to a high-impact project
+# that advances artificial intelligence. In this role, you'll apply your
+# expertise to help train next-generation AI systems. Your work will shape how
+# models learn, reason, and perform through high-quality, real-world input. No
+# prior experience in AI is required - your domain knowledge is what matters.
+#
+# Scope of Work
+#
+# - Review and critically assess AI-generated outputs for accuracy, logic, and
+#   alignment with best practices in your field.
+# - Design and refine prompts that challenge AI reasoning and reflect realistic
+#   scenarios relevant to your domain.
+# - Deliver clear, concise, and constructive written feedback to improve AI
+#   model responses and performance.
+# - Evaluate and annotate data with keen attention to detail, helping to build
+#   robust datasets for model training and validation.
+# - Conduct quality reviews on AI outputs, documentation, and feedback provided
+#   by other experts.
+# - Collaborate remotely with a diverse, global community of professionals,
+#   sharing insights to foster ongoing learning and improvement.
+# - Uphold ethical standards in AI development through careful analysis and
+#   thoughtful critique.
+#
+# Preferred Qualifications
+#
+# - 3+ years of experience in fields such as Software Engineering, Finance,
+#   Data Science, or Legal, with a proven record of producing exceptional
+#   written work (e.g., technical documentation, investment memos, legal
+#   memoranda, research papers, or strategy presentations).
+# - Outstanding written English with the ability to articulate complex
+#   analyses, deliver nuanced feedback, and communicate clearly in a remote
+#   setting.
+# - Demonstrated critical thinking and analytical skills, with experience
+#   reviewing, critiquing, or editing high-stakes documents.
+# - Strong attention to detail, professional writing ability, and adaptability
+#   when facing evolving project requirements.
+# - Experience working independently and collaboratively within remote or
+#   distributed environments.
+# - Backgrounds from leading technology companies, top consulting firms, elite
+#   financial institutions, premier law firms, or world-renowned universities
+#   are highly valued but not required.
+# - Exposure to data annotation, prompt engineering, or AI output evaluation is
+#   an advantage, though not essential.

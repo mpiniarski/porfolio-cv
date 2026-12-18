@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 type ResumePageProps = { searchParams: Promise<{ variant?: CvVariant }> };
 
 function getResumeVariant(value: string | string[] | undefined): CvVariant | undefined {
-  if (value === undefined) return undefined;
+  if (value === undefined) return "fs";
   const single = Array.isArray(value) ? value[value.length - 1] : value;
   if (CV_VARIANTS.includes(single as CvVariant)) return single as CvVariant;
   return undefined;
@@ -21,14 +21,14 @@ function getResumeVariant(value: string | string[] | undefined): CvVariant | und
 
 export default async function ResumePage({ searchParams }: ResumePageProps) {
   const { variant } = await searchParams;
+  let cv;
   try {
-    const { cv } = getCvData({ variant: getResumeVariant(variant) });
-    return <ResumePreview cv={cv} />;
+    ({ cv } = getCvData({ variant: getResumeVariant(variant) }));
   } catch (error) {
     if (isCvDataNotFoundError(error)) {
       notFound();
     }
     throw error;
   }
+  return <ResumePreview cv={cv} />;
 }
-

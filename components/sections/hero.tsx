@@ -171,14 +171,6 @@ export function HeroSection({
                     <div className="w-full h-full bg-primary/5" />
                   )}
                 </div>
-                <div className="absolute -bottom-6 -right-6 bg-background/90 backdrop-blur-sm border border-primary/20 rounded-2xl px-6 py-4 shadow-xl">
-                  <div className="flex items-center gap-3">
-                    <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
-                    <span className="text-sm">
-                      {cv.open_for_opportunities ? "Open for opportunities" : "Not currently available"}
-                    </span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -198,4 +190,3 @@ export function HeroSection({
     </section>
   );
 }
-

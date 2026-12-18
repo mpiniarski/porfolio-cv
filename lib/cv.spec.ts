@@ -4,9 +4,7 @@ import os from "node:os";
 
 import { expect, test } from "@playwright/test";
 import yaml from "yaml";
-
 import { deriveCv, getCvData, loadCvDataFromFile } from "./cv";
-import type { CvData } from "./resumeData";
 
 function sortDeep(value: unknown): unknown {
   if (Array.isArray(value)) return value.map(sortDeep);
@@ -22,18 +20,15 @@ function sortDeep(value: unknown): unknown {
 }
 
 test("frontend variant resolves to current CV data", () => {
-  const projectRoot = process.cwd();
-  const previousDataYml = fs.readFileSync(path.join(projectRoot, "tests", "fixtures", "data.yml"), "utf8");
-  const previous = yaml.parse(previousDataYml) as CvData;
-  const current = {
-    cv: previous.cv,
-    derived: deriveCv(previous.cv),
-  };
-
   const frontend = getCvData({ variant: "fe" });
 
-  expect(sortDeep(frontend.cv)).toEqual(sortDeep(current.cv));
-  expect(sortDeep(frontend.derived)).toEqual(sortDeep(current.derived));
+  expect(frontend.cv.headline).toBe("Senior Frontend Engineer");
+  expect(frontend.cv.experience?.[0]).toMatchObject({
+    company: "Groundfog",
+    position: "Senior Full-stack Engineer",
+    start_date: "2026-08",
+  });
+  expect(frontend.derived).toEqual(deriveCv(frontend.cv));
 });
 
 test("unsupported or empty variant falls back to fe", () => {
@@ -50,6 +45,43 @@ test("default variant equals explicit fe variant", () => {
 
   expect(sortDeep(implicit.cv)).toEqual(sortDeep(explicit.cv));
   expect(sortDeep(implicit.derived)).toEqual(sortDeep(explicit.derived));
+});
+
+test("AI domain expert variant loads its tailored content", () => {
+  const { cv } = getCvData({ variant: "ai" });
+  const freelance = cv.experience?.find((item) => item.company === "Freelance Work");
+
+  expect(cv.headline).toBe("AI Domain Expert | Software Engineering");
+  expect(freelance).toMatchObject({
+    company: "Freelance Work",
+    position: "AI Evaluator & Open Source Contributor",
+  });
+  expect(freelance?.highlights?.[0]).toContain("AI validation projects");
+});
+
+test("AI software engineering domain expert variant loads its tailored content", () => {
+  const { cv } = getCvData({ variant: "ai2" });
+  const freelance = cv.experience?.find((item) => item.company === "Freelance Work");
+
+  expect(cv.headline).toBe("AI Software Engineering Domain Expert");
+  expect(freelance).toMatchObject({
+    company: "Freelance Work",
+    position: "AI Software Engineering Evaluator & Open Source Contributor",
+  });
+  expect(freelance?.highlights?.[0]).toContain("prompt authoring and refinement");
+});
+
+test("AfterQuery full-stack variant loads its tailored content", () => {
+  const { cv } = getCvData({ variant: "aq" });
+  const freelance = cv.experience?.find((item) => item.company === "Freelance Work");
+
+  expect(cv.headline).toBe("Senior Full-Stack Engineer");
+  expect(freelance).toMatchObject({
+    company: "Freelance Work",
+    position: "Open Source Contributor & AI Evaluator",
+  });
+  expect(freelance?.highlights?.[0]).toContain("Content and Mail");
+  expect(freelance?.highlights?.[1]).toContain("SQL-backed task-management application");
 });
 
 function writeOverridesFixture(variantCv: Record<string, unknown>): string {

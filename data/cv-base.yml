@@ -13,14 +13,22 @@ cv:
   phone: "+48 505 409 892"
 
   experience:
-    - company: "Agent-Native by Builder.io"                                  # ← NEW entry (fills Feb-2026 → now gap; freshest TS/Node evidence)
-      position: "Open Source Contributor"
+    - company: "Groundfog"
+      position: "Senior Full-stack Engineer"
+      start_date: "2026-08"
+      location: "Warsaw · Remote"
+      highlights:
+        - "Building full-stack solutions with TypeScript, React, and AWS, including AI integrations."
+
+    - company: "Freelance Work"
+      position: "Open Source Contributor & AI Evaluator"
       start_date: "2026-05"
       # No end_date → ongoing role (renders "Present" and fills the timeline to now).
       highlights:
-        - "Contributed 6 merged pull requests (TypeScript, Node.js, React), including a core error-routing fix, improvements to the Content and Mail template applications, and developer tooling."   # ← CHANGED (":" → ", including" — the colon read as a complete list of all 6, making Tasks below look like a 7th)
+        - "Contributed 6 merged pull requests to Builder.io's Agent-Native project (TypeScript, Node.js, React), including a core error-routing fix, improvements to the Content and Mail template applications, and developer tooling."
         - "Designed and built Tasks, a personal task manager accepted as an official template application, implementing agent-native patterns in which AI agents and the UI share the same state and actions."
         - "Reported security issues discovered while adopting the framework and shared product feedback directly with the Builder.io team."
+        - "Delivered freelance AI validation projects involving prompt engineering, prompt authoring and refinement, AI model evaluation, and evaluation of AI-generated outputs."
 
     - company: "Balyasny Asset Management (BAM)"
       position: "Senior Frontend Engineer"
@@ -89,7 +97,7 @@ cv:
     - company: "No Spoon Tech Lab"
       position: "Full-stack Web Developer"
       location: "Spain"
-      start_date: "2018-06"
+      start_date: "2018-07"
       end_date: "2019-08"
       highlights:
         - "Built a real-time messaging platform for an online gaming product using React, KotlinJS, and the XMPP protocol — message synchronization, presence handling, and live updates across connected clients."   # ← CHANGED (2-page fit merge; "real-time … real-time" echo fixed)

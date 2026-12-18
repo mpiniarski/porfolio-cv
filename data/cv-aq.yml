@@ -1,0 +1,91 @@
+based_on: "./cv-base.yml"
+
+cv:
+  headline: "Senior Full-Stack Engineer"
+  resume_page1_experience_rows: 3
+  summary: "Senior Full-Stack Engineer with 10 years of experience building production web applications, analytical dashboards, workflow tools, content platforms, authentication systems, and real-time products. Experienced across TypeScript, React, Next.js, Node.js, Kotlin, Java, APIs, SQL, data modeling, caching, and complex business logic. Strong background in end-to-end architecture, responsive user interfaces, performance, testing, and delivering reliable software across varied domains."
+  short_summary: "Senior Full-Stack Engineer building end-to-end applications, dashboards, workflow tools, authentication systems, and real-time products with TypeScript, React, Next.js, Node.js, and Kotlin."
+
+  footer_tagline: "Senior Full-Stack Engineer | Next.js · TypeScript · Node.js"
+
+  skills:
+    - label: "Full-Stack"
+      details: "TypeScript · React · Next.js · Node.js · Server-side rendering · REST · GraphQL"
+
+    - label: "Backend & Data"
+      details: "Kotlin · Java · API design · Authentication systems · Microservices · SQL · MongoDB · Data modeling"
+
+    - label: "Real-Time & Performance"
+      details: "WebSockets · PartyKit · XMPP · TanStack Query · Caching · Virtualization · Performance profiling"
+
+    - label: "UI Engineering"
+      details: "Tailwind CSS · Vue · Vite · Design systems · Responsive interfaces · Data visualization · a11y"
+
+    - label: "Cloud & Quality"
+      details: "AWS · Terraform · Docker · CI/CD · Playwright · Testing · Observability (New Relic, Sentry)"
+
+  experience_overrides:
+    - company: "Freelance Work"
+      position: "Open Source Contributor & AI Evaluator"
+      highlights:
+        - "Contributed to Builder.io's Agent-Native full-stack project, including a core error-routing fix, improvements to the Content and Mail AI template applications, and developer tooling."
+        - "Designed and built Tasks, a complete SQL-backed task-management application accepted as an official Agent-Native template, using TypeScript, Node.js, and React with shared state and actions across AI agents and the UI."
+        - "Delivered freelance AI validation projects involving prompt engineering, prompt authoring and refinement, AI model evaluation, and evaluation of AI-generated outputs."
+
+    - company: "Balyasny Asset Management (BAM)"
+      highlights:
+        - "Built production React dashboards for exploring large-scale financial datasets, translating complex risk requirements into decision-support tools used by ~1000 users."
+        - "Developed an advanced Highcharts editor supporting configurable candlestick, scatter, and bar visualizations, data selection, axes, series, and styling."
+        - "Designed efficient frontend data flows with TanStack Query caching and optimized high-volume views through profiling, virtualization, and reduced DOM manipulation."
+
+    - company: "Dynamic Solutions"
+      resume_break_projects_after: 1
+
+# -----------------------------------------------------------------------------
+# TARGET JOB DESCRIPTION
+# Source: https://experts.afterquery.com/apply/senior-fullstack-software-engineer
+# Application status: Applied - Aug 6, 2026
+# Work arrangement: Remote, contract
+# Listed rate: $100-$180/hour
+#
+# Role Title: Senior Full-Stack Engineer
+#
+# AfterQuery empowers foundational AI labs, enterprises, and startups by
+# providing high-quality human-generated datasets that are essential for
+# fine-tuning more capable, refined, and reliable AI systems. The company is
+# building complex data infrastructure to capture useful data for major
+# clients and is backed by BoxGroup, Y Combinator, and strategic angel
+# investors.
+#
+# The role focuses on building diverse, production-quality applications that
+# serve as training examples for AI models. Each application should be a
+# complete, functional end-to-end product demonstrating different domains,
+# architectural patterns, features, and implementations.
+#
+# Responsibilities
+#
+# - Design and develop complete, production-quality applications from scratch
+#   across varied business domains and use cases using Next.js, Redis, and SQL
+#   databases.
+# - Build dashboards, management systems, workflow tools, and data-driven
+#   platforms that demonstrate diverse feature sets and architectural
+#   patterns.
+# - Implement comprehensive functionality including user authentication, data
+#   management, real-time features, reporting, and complex business logic.
+#
+# Required Qualifications
+#
+# - Strong proficiency in Next.js for modern, performant frontend applications
+#   with server-side rendering and API routes.
+# - Experience using Redis for caching, session management, and real-time data
+#   handling to optimize application performance.
+# - Solid experience designing and working with SQL databases such as
+#   PostgreSQL or MySQL, including schema design, queries, relationships, and
+#   optimization.
+# - Ability to architect production full-stack applications that effectively
+#   combine Next.js, Redis, and SQL databases.
+# - Experience implementing efficient data flows between the frontend, caching
+#   layer, and database to ensure responsive user experiences.
+# - Experience with Tailwind CSS for rapidly building responsive, custom user
+#   interfaces using utility-first styling.
+# - 5+ years of professional software engineering experience.

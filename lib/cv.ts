@@ -7,7 +7,7 @@ import type { CvData, PortfolioData } from "./resumeData";
 import { loadCvDataFromFile } from "./cv/load";
 import { deepMerge } from "./deepMerge";
 import { CvDataNotFoundError } from "./cv/errors";
-export const CV_VARIANTS = ["fe", "fs", "se", "nf"] as const;
+export const CV_VARIANTS = ["fe", "fs", "se", "nf", "ai", "ai2", "aq"] as const;
 export type CvVariant = (typeof CV_VARIANTS)[number];
 export { isCvDataNotFoundError } from "./cv/errors";
 export { loadCvDataFromFile };
@@ -121,4 +121,3 @@ export function deriveCv(cv: CvData["cv"]): CvDerived {
     workedWith,
   };
 }
-

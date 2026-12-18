@@ -1,0 +1,104 @@
+based_on: "./cv-base.yml"
+
+cv:
+  headline: "AI Software Engineering Domain Expert"
+  resume_page1_experience_rows: 3
+  summary: "AI Software Engineering Domain Expert with 10 years of experience building and reviewing complex systems across enterprise platforms, financial analytics, and developer tooling. Hands-on freelance experience in prompt authoring and refinement, AI model evaluation, and critical review of AI-generated outputs for accuracy, logic, and quality. Technical lead experienced in code review, architecture, documentation, quality assurance, and clear written feedback. MSc in Computer Science (Distributed Systems)."
+  short_summary: "Software engineering domain expert with 10 years of experience and hands-on work in prompt refinement, AI model evaluation, and technical output review."
+
+  footer_tagline: "AI Software Engineering Domain Expert | AI Evaluation · Technical Review"
+
+  skills:
+    - label: "AI Training & Evaluation"
+      details: "Prompt authoring and refinement · AI model and output evaluation · Technical content review · Evaluation criteria"
+
+    - label: "Technical Review & Writing"
+      details: "Code and documentation review · Architecture planning · Design specifications · Quality assurance · Constructive feedback"
+
+    - label: "Frontend"
+      details: "TypeScript · React · Vue · Next.js · REST · GraphQL · Vite · Design systems · a11y"
+
+    - label: "Backend & Platform"
+      details: "TypeScript · Node.js · Kotlin · Java · REST API design · Authentication systems · Microservices"
+
+    - label: "Cloud & Architecture"
+      details: "AWS · Terraform · Docker · MongoDB · System design · Distributed systems · Testing · CI/CD · Observability"
+
+  experience_overrides:
+    - company: "Freelance Work"
+      position: "AI Software Engineering Evaluator & Open Source Contributor"
+      highlights:
+        - "Delivered freelance AI validation projects involving prompt authoring and refinement, AI model evaluation, and critical review of AI-generated outputs for accuracy, logic, and quality."
+        - "Applied software engineering expertise to assess technical outputs and provide clear, actionable feedback on correctness and alignment with engineering best practices."
+        - "Contributed to Builder.io's Agent-Native TypeScript/Node.js/React project, built an accepted template application, reported security issues, and shared direct technical feedback."
+
+    - company: "Balyasny Asset Management (BAM)"
+      highlights:
+        - "Worked directly with risk managers to analyze complex financial requirements and translate them into accurate decision-support tools used by ~1000 users."
+        - "Built React dashboards and a configurable Highcharts editor for large-scale financial datasets, requiring careful validation of data behavior and analytical workflows."
+        - "Improved high-volume data-view quality and responsiveness through profiling, virtualization, efficient caching, and systematic technical evaluation."
+
+    - company: "Dynamic Solutions"
+      resume_break_projects_after: 1
+
+# -----------------------------------------------------------------------------
+# TARGET JOB DESCRIPTION
+# Source: https://jobs.micro1.ai/post/9c1927de-288b-45c9-b3d2-e68c6fb07c1f
+#
+# Role Title: AI Software Engineering Domain Expert
+# Role Type: Contractor (Part Time)
+# Location: Remote
+#
+# micro1 is engaging AI Software Engineering Domain Experts to contribute to a
+# customer's project focused on developing and refining advanced AI systems. In
+# this role, you'll apply your expertise to help train next-generation AI
+# systems. Your work will shape how models learn, reason, and perform through
+# high-quality, real-world input. No prior experience in AI is required - your
+# domain knowledge is what matters.
+#
+# Scope of Work
+#
+# - Analyze, review, and enhance AI-generated technical content, ensuring
+#   clarity, accuracy, and alignment with best practices in software
+#   engineering.
+# - Create, refine, and evaluate prompts and instructions designed to guide AI
+#   models in producing high-quality technical deliverables.
+# - Conduct rubric-based assessments of AI model outputs, providing detailed
+#   feedback on quality, correctness, and completeness.
+# - Draft and edit technical documentation, architecture plans, RFCs, design
+#   specifications, and engineering proposals for use in AI training.
+# - Perform independent research and fact-checking to validate technical
+#   assertions and ensure data-driven accuracy in content.
+# - Interpret and annotate data, leveraging software engineering expertise to
+#   support nuanced evaluation and labeling tasks.
+# - Collaborate asynchronously with project leads and other experts to meet
+#   deliverable requirements within established guidelines.
+#
+# Preferred Qualifications
+#
+# - 3+ years of professional experience in software engineering roles such as
+#   Software Engineer, Senior Software Engineer, Staff Engineer, Technical
+#   Lead, Engineering Manager, or Solutions Architect.
+# - Track record of authoring or reviewing technical artifacts, including
+#   documentation, architecture documents, design specifications, RFCs,
+#   engineering proposals, postmortems, technical blogs, or code reviews.
+# - Exceptional critical thinking, analytical reasoning, and logical
+#   problem-solving skills.
+# - Demonstrated attention to detail and commitment to quality assurance in
+#   technical outputs.
+# - Strong written communication abilities, with experience in professional or
+#   technical writing and editing.
+# - Familiarity with AI coding tools (e.g., code assistants or automated
+#   documentation generators) is a plus, but not required.
+# - Advanced degree (Master's, JD, MBA, PhD) or credentials from highly
+#   selective universities or equivalent academic programs are highly
+#   regarded.
+#
+# Required/related skills listed in the posting: critical thinking, analytical
+# reasoning, attention to detail, quality assurance, written communication,
+# technical documentation, prompt authoring and refinement, AI output
+# evaluation, professional writing, report writing, business communication,
+# problem solving, content review, data interpretation, logical reasoning,
+# professional editing, independent research, data annotation, rubric-based
+# evaluation, content evaluation, AI model evaluation, fact-checking, RLHF,
+# technical editing, and prompt engineering.

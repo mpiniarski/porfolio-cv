@@ -2,8 +2,8 @@ based_on: "./cv-base.yml"
 cv:
   headline: "Senior Full-stack Engineer"
   resume_page1_experience_rows: 3   # OSS entry is short; pull Dynamic Solutions' first slice onto page 1
-  summary: "Senior Full-stack Engineer with 10 years of experience building end-to-end systems across frontend and backend. Delivered scalable APIs, data pipelines, and complex UIs using TypeScript/React, Node.js, and Kotlin. Strong focus on system design, performance, and reliability."
-  short_summary: "Senior Full-stack Engineer building robust products end-to-end — from complex frontend systems and design systems to backend services and platform reliability."
+  summary: "Senior Full-stack Engineer with 10+ years of experience building complex systems, including data-heavy applications, visual CMS editors with drag-and-drop page editing, and scalable platform architectures using AWS and TypeScript. Led frontend development across enterprise platforms and internal tools, delivering AI-powered interfaces and analytical dashboards. Strong focus on performance, maintainability, and engineering quality (CI/CD, testing, a11y)."
+  short_summary: "Senior Full-stack Engineer building complex systems with TypeScript, React, and AWS — from AI-powered interfaces and visual CMS editors to data-heavy analytical dashboards."
   footer_tagline: "Senior Full-stack Engineer | React · Node.js · Kotlin"
   skills:
     - label: "Frontend"
@@ -21,5 +21,4 @@ cv:
     # Page 1 carries Siemens only; Mann+Hummel continues on page 2 (scalar override — projects stay from cv-base).
     - company: "Dynamic Solutions"
       resume_break_projects_after: 1
-
 
